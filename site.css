@@ -1,0 +1,95 @@
+body{
+	margin:0;
+	padding:0;
+	font-family:Arial;
+	background-color:#90EE90;
+	font-size:16px;
+	line-height:1.6
+}
+
+header{
+	background-color:#007A33;
+	color:#FFF;
+	padding:20px;
+	text-align:center
+}
+header h1{
+	margin:0
+}
+
+nav ul{
+	margin:0;
+	padding:0;
+	list-style:none;
+	text-align:center
+}
+
+nav li{
+	display:inline-block;
+	margin-right:10px
+}
+
+nav a{
+	color:#fff;
+	text-decoration:none
+}
+section{
+	padding:20px;
+	background-color:#90EE90;
+	margin:auto;
+	
+}
+.image-container{
+	padding:20px;
+	text-align:center;
+	border-top:2px solid #FFF;
+	
+}
+#Jogador{
+	padding:20px;
+	border-top:2px solid #FFF;
+}
+.tabela{
+	background-color:#FFF;
+	text-align:center;
+	padding:20px;
+}
+footer{
+	background-color:#007A33;
+	color:#FFF;
+	padding:20px;
+	text-align:center
+}
+
+@media(max-width:600px){
+	header{
+	padding:5px;
+	color:#FFF;
+	text-align:center
+	}
+	nav ul{
+		display:block 0 10;
+		text-align:center;
+	}
+	
+	nav li{
+		display:inline-block;
+		margin:5px 0
+	}
+	section{
+		padding:10px;
+		margin:auto;
+	}
+	
+	.image-container{
+	padding:10px;
+	text-align:center;
+	border-top:2px solid #FFF;
+	}
+	footer{
+	background-color:#007A33;
+	color:#FFF;
+	padding:10px;
+	text-align:center
+}
+}
